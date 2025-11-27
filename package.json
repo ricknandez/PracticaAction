@@ -1,0 +1,67 @@
+{
+  "name": "uscape-game",
+  "version": "1.0.0",
+  "description": "U Scape - Pixel Adventure Game - Juego de escape escolar estilo top-down",
+  "main": "index.html",
+  "scripts": {
+    "test": "jest --coverage=false",
+    "test:coverage": "jest --coverage",
+    "test:watch": "jest --watch",
+    "lint:html": "htmlhint \"**/*.html\" --config .htmlhintrc",
+    "lint:css": "stylelint \"**/*.css\" --config .stylelintrc.json",
+    "lint": "npm run lint:html && npm run lint:css",
+    "build": "node build.js",
+    "serve": "npx http-server dist -p 8080",
+    "dev": "npx http-server . -p 3000"
+  },
+  "keywords": [
+    "game",
+    "pixel-art",
+    "escape",
+    "strategy",
+    "uscape",
+    "unity",
+    "html5"
+  ],
+  "author": "Equipo U Scape - UTEC",
+  "contributors": [
+    "Mauricio Mercado Garza",
+    "Jeser Ortiz De León",
+    "Juan Carlos Martínez Pinero",
+    "Edgar Ricardo Pulido Hernández",
+    "Adrián Yael Guajardo Saavedra"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TU-USUARIO/uscape-game.git"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.11",
+    "htmlhint": "^1.1.4",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "stylelint": "^16.1.0",
+    "stylelint-config-standard": "^36.0.0"
+  },
+  "dependencies": {},
+  "jest": {
+    "testEnvironment": "jsdom",
+    "coverageDirectory": "coverage",
+    "collectCoverageFrom": [
+      "**/*.js",
+      "!node_modules/**",
+      "!coverage/**",
+      "!dist/**",
+      "!build.js"
+    ],
+    "testMatch": [
+      "**/tests/**/*.test.js",
+      "**/tests/**/*.spec.js"
+    ],
+    "moduleFileExtensions": [
+      "js",
+      "json"
+    ]
+  }
+}
